@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios profesionales de farmacia y atención farmacéutica.">
+    <title>Farmacia Profesional | Servicios Farmacéuticos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#inicio" class="logo">
+                <span class="logo-icon">✚</span>
+                <span>Servi<span class="logo-light">Miha</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Sobre mí</a></li>
+                <li><a href="#tarifas">Tarifario</a></li>
+                <li><a href="#contacto" class="nav-contact">Contacto ↗</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+                    <span class="eyebrow">
+                        <span class="status-dot"></span>
+                        ATENCIÓN FARMACÉUTICA PROFESIONAL
+                    </span>
+
+                    <h1>
+                        Tu salud merece
+                        <span>atención profesional.</span>
+                    </h1>
+
+                    <p>
+                        Servicios y orientación farmacéutica con compromiso,
+                        responsabilidad y vocación de servicio.
+                        Estoy aquí para ayudarte.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary whatsapp-link">
+                            Consultar por WhatsApp <span>↗</span>
+                        </a>
+                        <a href="#servicios" class="btn btn-outline">
+                            Conocer servicios
+                        </a>
+                    </div>
+
+                    <div class="hero-trust">
+                        <div class="trust-icon">✓</div>
+                        <div>
+                            <strong>Atención personalizada</strong>
+                            <small>Compromiso y profesionalismo</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-image">
+                        <!-- Reemplaza esta URL por una fotografía propia -->
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900"
+                             alt="Profesional del área de salud">
+                    </div>
+
+                    <div class="floating-card">
+                        <div class="floating-icon">✚</div>
+                        <div>
+                            <strong>Atención profesional</strong>
+                            <small>Orientación responsable</small>
+                        </div>
+                    </div>
+
+                    <div class="hero-decoration"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BENEFICIOS -->
+        <section class="benefits">
+            <div class="container benefits-grid">
+                <div class="benefit">
+                    <span>✦</span>
+                    <div>
+                        <strong>Profesionalismo</strong>
+                        <small>Atención responsable</small>
+                    </div>
+                </div>
+                <div class="benefit">
+                    <span>♡</span>
+                    <div>
+                        <strong>Compromiso</strong>
+                        <small>Vocación de servicio</small>
+                    </div>
+                </div>
+                <div class="benefit">
+                    <span>◷</span>
+                    <div>
+                        <strong>Disponibilidad</strong>
+                        <small>Consulta horarios</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section class="section" id="servicios">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">LO QUE OFREZCO</span>
+                    <h2>Servicios profesionales</h2>
+                    <p>
+                        Conoce los servicios disponibles y encuentra
+                        la orientación que necesitas.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <div class="service-icon">💊</div>
+                        <span class="service-number">01</span>
+                        <h3>Orientación farmacéutica</h3>
+                        <p>
+                            Información sobre el uso adecuado,
+                            conservación y manejo responsable de medicamentos.
+                        </p>
+                        <a href="#" class="service-link whatsapp-link"
+                           data-message="Hola, quisiera información sobre orientación farmacéutica.">
+                            Consultar servicio ↗
+                        </a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">📋</div>
+                        <span class="service-number">02</span>
+                        <h3>Asesoría farmacéutica</h3>
+                        <p>
+                            Orientación sobre buenas prácticas y
+                            procedimientos relacionados con farmacia.
+                        </p>
+                        <a href="#" class="service-link whatsapp-link"
+                           data-message="Hola, quisiera información sobre asesoría farmacéutica.">
+                            Consultar servicio ↗
+                        </a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🏥</div>
+                        <span class="service-number">03</span>
+                        <h3>Gestión de farmacia</h3>
+                        <p>
+                            Asesoría en organización, almacenamiento
+                            y control de productos farmacéuticos.
+                        </p>
+                        <a href="#" class="service-link whatsapp-link"
+                           data-message="Hola, quisiera información sobre gestión de farmacia.">
+                            Consultar servicio ↗
+                        </a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">📚</div>
+                        <span class="service-number">04</span>
+                        <h3>Capacitación</h3>
+                        <p>
+                            Actividades formativas y orientación
+                            sobre temas relacionados con farmacia.
+                        </p>
+                        <a href="#" class="service-link whatsapp-link"
+                           data-message="Hola, quisiera información sobre capacitaciones.">
+                            Consultar servicio ↗
+                        </a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🔬</div>
+                        <span class="service-number">05</span>
+                        <h3>Información de medicamentos</h3>
+                        <p>
+                            Información profesional sobre características,
+                            conservación y uso responsable.
+                        </p>
+                        <a href="#" class="service-link whatsapp-link"
+                           data-message="Hola, quisiera información sobre medicamentos.">
+                            Consultar servicio ↗
+                        </a>
+                    </article>
+
+                    <article class="service-card service-special">
+                        <div class="service-icon">✦</div>
+                        <span class="service-number">06</span>
+                        <h3>Servicio personalizado</h3>
+                        <p>
+                            ¿Necesitas otro servicio? Escríbeme
+                            para conocer tu requerimiento.
+                        </p>
+                        <a href="#" class="service-link whatsapp-link"
+                           data-message="Hola, quisiera consultar por un servicio personalizado.">
+                            Solicitar información ↗
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE MI -->
+        <section class="about-section" id="nosotros">
+            <div class="container about-grid">
+
+                <div class="about-visual">
+                    <div class="about-photo">
+                        <!-- Reemplazar por fotografía del profesional -->
+                        <img src="img\imagen1.jpeg"
+                             alt="Profesional farmacéutico">
+                    </div>
+                    <div class="about-label">
+                        <span>✚</span>
+                        Profesional de Farmacia
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="eyebrow">CONÓCEME</span>
+                    <h2>Comprometido con la salud y el bienestar.</h2>
+
+                    <p>
+                        Hola, soy <strong>Mihael Sandoval</strong>,
+                        profesional titulado en Enfermeria.
+                    </p>
+
+                    <p>
+                        Mi objetivo es brindar servicios de enfermeria
+                        con responsabilidad, ética y dedicación,
+                        ofreciendo una atención cercana y profesional.
+                    </p>
+
+                    <div class="profile-details">
+                        <div>
+                            <span>✦</span>
+                            <div>
+                                <strong>Formación académica</strong>
+                                <small>Instituto Carrion</small>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span>✦</span>
+                            <div>
+                                <strong>Grado profesional</strong>
+                                <small>Titulado en Enfermeria</small>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span>✦</span>
+                            <div>
+                                <strong>Experiencia</strong>
+                                <small>5 años en servicios de enfermeria</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn btn-primary whatsapp-link">
+                        Contactar conmigo ↗
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TARIFARIO -->
+        <section class="section pricing-section" id="tarifas">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">PRECIOS Y SERVICIOS</span>
+                    <h2>Tarifario de servicios</h2>
+                    <p>
+                        Consulta los precios referenciales de los servicios.
+                        Escríbeme para conocer la disponibilidad.
+                    </p>
+                </div>
+
+                <div class="pricing-grid" id="pricingGrid">
+                    <!-- Los precios se generan desde JavaScript -->
+                </div>
+
+                <p class="pricing-note">
+                    * Los precios son referenciales y pueden variar
+                    según el servicio y sus características.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="contact-section" id="contacto">
+            <div class="container contact-grid">
+
+                <div class="contact-content">
+                    <span class="eyebrow">ESTAMOS EN CONTACTO</span>
+                    <h2>¿Necesitas más información?</h2>
+                    <p>
+                        Estoy disponible para atender tus consultas
+                        y brindarte información sobre los servicios.
+                    </p>
+
+                    <div class="contact-item">
+                        <span>✉</span>
+                        <div>
+                            <small>Correo electrónico</small>
+                            <strong id="emailText">mihaelvaron@gmail.com</strong>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span>☎</span>
+                        <div>
+                            <small>WhatsApp</small>
+                            <strong id="phoneText">+51 924 605 149</strong>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span>⌖</span>
+                        <div>
+                            <small>Ubicación</small>
+                            <strong id="locationText">Lima, Perú</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-card-icon">✚</div>
+                    <h3>Hablemos por WhatsApp</h3>
+                    <p>
+                        Envíame un mensaje y con gusto
+                        responderé tus consultas.
+                    </p>
+                    <a href="#" class="btn btn-whatsapp whatsapp-link">
+                        <span>◉</span> Iniciar conversación
+                    </a>
+                    <small>Atención según disponibilidad.</small>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#inicio" class="logo footer-logo">
+                <span class="logo-icon">✚</span>
+                FARMA<span class="logo-light">PRO</span>
+            </a>
+
+            <p>© <span id="year"></span> Todos los derechos reservados.</p>
+
+            <a href="#inicio">Volver arriba ↑</a>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOTANTE -->
+    <a href="#" class="floating-whatsapp whatsapp-link"
+       aria-label="Contactar por WhatsApp">
+        ◉
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
